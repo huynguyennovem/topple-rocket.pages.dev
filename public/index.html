@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Topple Rocket — one-tap rocket landing game</title>
+  <meta name="description" content="Topple Rocket is a one-tap arcade game for iOS and Android. Burn left or right to balance a rocket booster, fly through the gates and stick the landing on a pad, a drone ship or a catch tower.">
+  <meta name="theme-color" content="#4d9be8">
+  <link rel="canonical" href="https://topple-rocket.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Topple Rocket">
+  <meta property="og:description" content="Tap to burn. Balance the booster. Don't flip.">
+  <meta property="og:url" content="https://topple-rocket.pages.dev/">
+  <meta property="og:image" content="https://topple-rocket.pages.dev/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="/img/menu.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hero">
+    <span class="cloud c1"></span>
+    <span class="cloud c2"></span>
+    <span class="cloud c3"></span>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="logo">Topple<br>Rocket</h1>
+        <p class="tagline">Tap to burn. Balance the booster. Stick the landing. Don't flip.</p>
+        <div class="stores" id="download">
+          <a class="store" aria-disabled="true" role="link">
+            <small>Coming soon</small>
+            <img src="/img/badges/app-store.png" width="270" height="90" alt="Download on the App Store">
+          </a>
+          <a class="store" aria-disabled="true" role="link">
+            <small>Coming soon</small>
+            <img src="/img/badges/google-play.png" width="270" height="80" alt="Get it on Google Play">
+          </a>
+        </div>
+      </div>
+      <div class="phone">
+        <img src="/img/menu.webp" width="540" height="960" alt="Topple Rocket title screen with the TALON 00 booster on the launch pad" fetchpriority="high">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="how-to-play">
+      <div class="wrap">
+        <h2>How to play</h2>
+        <div class="play-grid">
+          <ol class="steps">
+            <li class="card">
+              <b>1</b>
+              <div>
+                <h3>Tap left or right</h3>
+                <p>Tap the left or right half of the screen to fire the engine and tilt the booster. It balances like a broom on your fingertip.</p>
+              </div>
+            </li>
+            <li class="card">
+              <b>2</b>
+              <div>
+                <h3>Thread the gates</h3>
+                <p>Every stage has 20 gates. Slip through them while birds, balloons, meteors and debris get in your way.</p>
+              </div>
+            </li>
+            <li class="card">
+              <b>3</b>
+              <div>
+                <h3>Land it upright</h3>
+                <p>Come down slow and straight onto the target. Too fast or too tilted and the booster topples.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="shot">
+            <img src="/img/flight.webp" width="540" height="960" loading="lazy" alt="A booster flying up through the gates at dusk">
+          </div>
+        </div>
+        <div class="score">
+          <span class="chip">+1 per gate</span>
+          <span class="chip">+5 per landing</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="missions">
+      <div class="wrap">
+        <h2>Three missions</h2>
+        <div class="missions">
+          <article class="mission card">
+            <img src="/img/coastal.webp" width="540" height="960" loading="lazy" alt="Booster lifting off from a coastal landing pad">
+            <div>
+              <span class="tag">MISSION 1 · 12 STAGES</span>
+              <h3>Coastal Landing</h3>
+              <p>Hop across landing pads on the coast. Touch down slow and upright on every pad while seabirds join the flight.</p>
+            </div>
+          </article>
+          <article class="mission card">
+            <img src="/img/ocean.webp" width="540" height="960" loading="lazy" alt="Booster landing on a drone ship at sea">
+            <div>
+              <span class="tag">MISSION 2 · 12 STAGES</span>
+              <h3>Ocean Landing</h3>
+              <p>Land on drone ships rolling in the waves. Stronger wind, a curious whale, balloons and meteors.</p>
+            </div>
+          </article>
+          <article class="mission card">
+            <img src="/img/station.webp" width="540" height="960" loading="lazy" alt="Booster caught by the arms of a catch tower">
+            <div>
+              <span class="tag">MISSION 3 · 12 STAGES</span>
+              <h3>Station Delivery</h3>
+              <p>One long climb past catch towers whose arms grab your booster, then dock nose-first with the station at 400 km.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ships">
+      <div class="wrap">
+        <h2>Unlock the fleet</h2>
+        <div class="ships">
+          <article class="ship card">
+            <svg viewBox="0 0 74 140" aria-hidden="true">
+              <path class="flame" d="M31 102 L37 132 L43 102 Z"/><path class="flame-core" d="M34 102 L37 120 L40 102 Z"/>
+              <path class="leg" d="M31 92 L15 112 M43 92 L59 112"/>
+              <rect class="foot" x="10" y="110" width="10" height="5" rx="2"/><rect class="foot" x="54" y="110" width="10" height="5" rx="2"/>
+              <path class="hull" d="M29 102 V20 Q37 4 45 20 V102 Z"/>
+              <rect class="band" x="30" y="30" width="14" height="6"/>
+            </svg>
+            <h3>TALON 00</h3>
+            <p>Single engine, light and twitchy.</p>
+            <p class="unlock">Ready from the start</p>
+          </article>
+          <article class="ship card">
+            <svg viewBox="0 0 74 140" aria-hidden="true">
+              <path class="flame" d="M30 102 L37 136 L44 102 Z"/><path class="flame-core" d="M33.5 102 L37 124 L40.5 102 Z"/>
+              <path class="leg" d="M31 92 L13 114 M43 92 L61 114"/>
+              <rect class="foot" x="8" y="112" width="10" height="5" rx="2"/><rect class="foot" x="56" y="112" width="10" height="5" rx="2"/>
+              <path class="hull" d="M29 102 V14 Q37 -2 45 14 V102 Z"/>
+              <rect class="band" x="30" y="24" width="14" height="6"/>
+              <rect class="foot" x="23" y="34" width="6" height="7" rx="1"/><rect class="foot" x="45" y="34" width="6" height="7" rx="1"/>
+            </svg>
+            <h3>TALON 10</h3>
+            <p>Taller booster with a stronger burn.</p>
+            <p class="unlock">Best score 60</p>
+          </article>
+          <article class="ship card">
+            <svg viewBox="0 0 74 140" aria-hidden="true">
+              <path class="flame" d="M13 102 L19 126 L25 102 Z M31 102 L37 132 L43 102 Z M49 102 L55 126 L61 102 Z"/>
+              <path class="flame-core" d="M34 102 L37 120 L40 102 Z"/>
+              <path class="leg" d="M14 94 L6 112 M60 94 L68 112"/>
+              <path class="hull" d="M12 102 V28 Q19 16 26 28 V102 Z M48 102 V28 Q55 16 62 28 V102 Z"/>
+              <path class="hull" d="M29 102 V18 Q37 2 45 18 V102 Z"/>
+              <rect class="band" x="30" y="28" width="14" height="6"/>
+            </svg>
+            <h3>TALON 20</h3>
+            <p>Three cores, three flames, heavy power.</p>
+            <p class="unlock">Best score 150</p>
+          </article>
+          <article class="ship card">
+            <svg viewBox="0 0 74 140" aria-hidden="true">
+              <path class="flame" d="M27 102 L31 124 L35 102 Z M33 102 L37 132 L41 102 Z M39 102 L43 124 L47 102 Z"/>
+              <path class="steel" d="M24 84 L12 106 L24 100 Z M50 84 L62 106 L50 100 Z M24 34 L16 46 L24 46 Z M50 34 L58 46 L50 46 Z"/>
+              <path class="steel" d="M24 102 V30 Q37 -6 50 30 V102 Z"/>
+            </svg>
+            <h3>STARSLIP 30</h3>
+            <p>No legs. Only the tower can catch it.</p>
+            <p class="unlock">Best 600 · after Mission 2</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <div class="wrap">
+        <h2>Screenshots</h2>
+        <div class="gallery">
+          <div class="shot"><img src="/img/briefing.webp" width="540" height="960" loading="lazy" alt="Mission briefing for Coastal Landing"></div>
+          <div class="shot"><img src="/img/ocean.webp" width="540" height="960" loading="lazy" alt="Landing on a drone ship"></div>
+          <div class="shot"><img src="/img/docking.webp" width="540" height="960" loading="lazy" alt="Booster docking with the space station"></div>
+          <div class="shot"><img src="/img/gameover.webp" width="540" height="960" loading="lazy" alt="Game over screen with retry and revive buttons"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Ready for liftoff?</h2>
+        <p>Topple Rocket is coming soon to iPhone and Android.</p>
+        <div class="stores">
+          <a class="store" aria-disabled="true" role="link">
+            <small>Coming soon</small>
+            <img src="/img/badges/app-store.png" width="270" height="90" alt="Download on the App Store">
+          </a>
+          <a class="store" aria-disabled="true" role="link">
+            <small>Coming soon</small>
+            <img src="/img/badges/google-play.png" width="270" height="80" alt="Get it on Google Play">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Use</a>
+        <a href="/support/">Support</a>
+      </nav>
+      <p>© 2026 Topple Rocket</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "topple-rocket-pages",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public --project-name topple-rocket --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}
