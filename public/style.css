@@ -290,17 +290,6 @@ footer nav { display: flex; justify-content: center; gap: 1.4rem; flex-wrap: wra
 
 .doc th { color: var(--yellow); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
 
-.draft {
-  background: var(--cream);
-  color: var(--ink);
-  border: 3px solid var(--ink);
-  border-radius: 12px;
-  padding: 1rem 1.2rem;
-  margin: 1.2rem 0 1.6rem;
-}
-
-.draft a { color: #8a3d00; }
-
 .back { display: inline-block; margin-bottom: 1rem; font-weight: 800; }
 
 @media (max-width: 599px) {
