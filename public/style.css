@@ -66,15 +66,16 @@ section { padding: 3.5rem 0; }
   text-shadow: var(--outline);
 }
 
-.stores { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
+.stores { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-end; justify-content: center; }
 
 .store {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
   gap: .35rem;
-  cursor: not-allowed;
 }
+
+.store[aria-disabled="true"] { cursor: not-allowed; }
 
 .store img { height: 46px; width: auto; }
 
@@ -305,7 +306,7 @@ footer nav { display: flex; justify-content: center; gap: 1.4rem; flex-wrap: wra
   .hero-grid { grid-template-columns: 1.15fr .85fr; }
   .hero-copy { text-align: left; }
   .tagline { margin-inline: 0; }
-  .stores { justify-content: flex-start; }
+  .hero .stores { justify-content: flex-start; }
   .store img { height: 52px; }
   .play-grid { grid-template-columns: 1.2fr .8fr; }
   .missions { grid-template-columns: repeat(3, 1fr); }
